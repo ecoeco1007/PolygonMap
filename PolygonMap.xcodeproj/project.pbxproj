@@ -1,0 +1,412 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CACD4A572E50B75F0047E537 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACD4A562E50B75F0047E537 /* AppDelegate.swift */; };
+		CACD4A592E50B75F0047E537 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACD4A582E50B75F0047E537 /* SceneDelegate.swift */; };
+		CACD4A5E2E50B75F0047E537 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CACD4A5C2E50B75F0047E537 /* Main.storyboard */; };
+		CACD4A602E50B7610047E537 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CACD4A5F2E50B7610047E537 /* Assets.xcassets */; };
+		CACD4A632E50B7610047E537 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CACD4A612E50B7610047E537 /* LaunchScreen.storyboard */; };
+		CACD4A6B2E50B7C40047E537 /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACD4A6A2E50B7C40047E537 /* MapViewController.swift */; };
+		CACD4A6D2E50B9C60047E537 /* tokyo.geojson in Resources */ = {isa = PBXBuildFile; fileRef = CACD4A6C2E50B9C60047E537 /* tokyo.geojson */; };
+		CACD4A712E50D8D70047E537 /* tokyo_city.geojson in Resources */ = {isa = PBXBuildFile; fileRef = CACD4A702E50D8D70047E537 /* tokyo_city.geojson */; };
+		CAD885D92E51FB3300A26D9A /* GeoJSONFeatureCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAD885D82E51FB3300A26D9A /* GeoJSONFeatureCollection.swift */; };
+		CAD885DB2E51FC0200A26D9A /* JSONFeatureCollection.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAD885DA2E51FC0200A26D9A /* JSONFeatureCollection.swift */; };
+		CAD885DE2E51FD4800A26D9A /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = CAD885DD2E51FD4800A26D9A /* ZIPFoundation */; };
+		CAD885E02E5201DB00A26D9A /* tokyo_city_polygon_zip.zip in Resources */ = {isa = PBXBuildFile; fileRef = CAD885DF2E5201DB00A26D9A /* tokyo_city_polygon_zip.zip */; };
+		CAD885E22E52098F00A26D9A /* tokyo_city_polygon.json in Resources */ = {isa = PBXBuildFile; fileRef = CAD885E12E52098F00A26D9A /* tokyo_city_polygon.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CACD4A532E50B75F0047E537 /* PolygonMap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PolygonMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CACD4A562E50B75F0047E537 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		CACD4A582E50B75F0047E537 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		CACD4A5D2E50B75F0047E537 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		CACD4A5F2E50B7610047E537 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CACD4A622E50B7610047E537 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		CACD4A642E50B7610047E537 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CACD4A6A2E50B7C40047E537 /* MapViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewController.swift; sourceTree = "<group>"; };
+		CACD4A6C2E50B9C60047E537 /* tokyo.geojson */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = tokyo.geojson; sourceTree = "<group>"; };
+		CACD4A702E50D8D70047E537 /* tokyo_city.geojson */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = tokyo_city.geojson; sourceTree = "<group>"; };
+		CAD885D82E51FB3300A26D9A /* GeoJSONFeatureCollection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoJSONFeatureCollection.swift; sourceTree = "<group>"; };
+		CAD885DA2E51FC0200A26D9A /* JSONFeatureCollection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONFeatureCollection.swift; sourceTree = "<group>"; };
+		CAD885DF2E5201DB00A26D9A /* tokyo_city_polygon_zip.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = tokyo_city_polygon_zip.zip; sourceTree = "<group>"; };
+		CAD885E12E52098F00A26D9A /* tokyo_city_polygon.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = tokyo_city_polygon.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CACD4A502E50B75F0047E537 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CAD885DE2E51FD4800A26D9A /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CACD4A4A2E50B75F0047E537 = {
+			isa = PBXGroup;
+			children = (
+				CACD4A552E50B75F0047E537 /* PolygonMap */,
+				CACD4A542E50B75F0047E537 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CACD4A542E50B75F0047E537 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CACD4A532E50B75F0047E537 /* PolygonMap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CACD4A552E50B75F0047E537 /* PolygonMap */ = {
+			isa = PBXGroup;
+			children = (
+				CACD4A562E50B75F0047E537 /* AppDelegate.swift */,
+				CACD4A582E50B75F0047E537 /* SceneDelegate.swift */,
+				CAD885D82E51FB3300A26D9A /* GeoJSONFeatureCollection.swift */,
+				CAD885DA2E51FC0200A26D9A /* JSONFeatureCollection.swift */,
+				CACD4A6A2E50B7C40047E537 /* MapViewController.swift */,
+				CACD4A5C2E50B75F0047E537 /* Main.storyboard */,
+				CACD4A5F2E50B7610047E537 /* Assets.xcassets */,
+				CACD4A612E50B7610047E537 /* LaunchScreen.storyboard */,
+				CACD4A6C2E50B9C60047E537 /* tokyo.geojson */,
+				CACD4A702E50D8D70047E537 /* tokyo_city.geojson */,
+				CAD885E12E52098F00A26D9A /* tokyo_city_polygon.json */,
+				CAD885DF2E5201DB00A26D9A /* tokyo_city_polygon_zip.zip */,
+				CACD4A642E50B7610047E537 /* Info.plist */,
+			);
+			path = PolygonMap;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CACD4A522E50B75F0047E537 /* PolygonMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CACD4A672E50B7610047E537 /* Build configuration list for PBXNativeTarget "PolygonMap" */;
+			buildPhases = (
+				CACD4A4F2E50B75F0047E537 /* Sources */,
+				CACD4A502E50B75F0047E537 /* Frameworks */,
+				CACD4A512E50B75F0047E537 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PolygonMap;
+			packageProductDependencies = (
+				CAD885DD2E51FD4800A26D9A /* ZIPFoundation */,
+			);
+			productName = PolygonMap;
+			productReference = CACD4A532E50B75F0047E537 /* PolygonMap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CACD4A4B2E50B75F0047E537 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					CACD4A522E50B75F0047E537 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = CACD4A4E2E50B75F0047E537 /* Build configuration list for PBXProject "PolygonMap" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CACD4A4A2E50B75F0047E537;
+			packageReferences = (
+				CAD885DC2E51FD4800A26D9A /* XCRemoteSwiftPackageReference "ZipFoundation" */,
+			);
+			productRefGroup = CACD4A542E50B75F0047E537 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CACD4A522E50B75F0047E537 /* PolygonMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CACD4A512E50B75F0047E537 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CACD4A632E50B7610047E537 /* LaunchScreen.storyboard in Resources */,
+				CACD4A602E50B7610047E537 /* Assets.xcassets in Resources */,
+				CACD4A5E2E50B75F0047E537 /* Main.storyboard in Resources */,
+				CAD885E22E52098F00A26D9A /* tokyo_city_polygon.json in Resources */,
+				CAD885E02E5201DB00A26D9A /* tokyo_city_polygon_zip.zip in Resources */,
+				CACD4A6D2E50B9C60047E537 /* tokyo.geojson in Resources */,
+				CACD4A712E50D8D70047E537 /* tokyo_city.geojson in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CACD4A4F2E50B75F0047E537 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CACD4A572E50B75F0047E537 /* AppDelegate.swift in Sources */,
+				CAD885DB2E51FC0200A26D9A /* JSONFeatureCollection.swift in Sources */,
+				CAD885D92E51FB3300A26D9A /* GeoJSONFeatureCollection.swift in Sources */,
+				CACD4A592E50B75F0047E537 /* SceneDelegate.swift in Sources */,
+				CACD4A6B2E50B7C40047E537 /* MapViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		CACD4A5C2E50B75F0047E537 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CACD4A5D2E50B75F0047E537 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		CACD4A612E50B7610047E537 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				CACD4A622E50B7610047E537 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		CACD4A652E50B7610047E537 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CACD4A662E50B7610047E537 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CACD4A682E50B7610047E537 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PolygonMap/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mikan.PolygonMap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CACD4A692E50B7610047E537 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PolygonMap/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = mikan.PolygonMap;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CACD4A4E2E50B75F0047E537 /* Build configuration list for PBXProject "PolygonMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CACD4A652E50B7610047E537 /* Debug */,
+				CACD4A662E50B7610047E537 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CACD4A672E50B7610047E537 /* Build configuration list for PBXNativeTarget "PolygonMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CACD4A682E50B7610047E537 /* Debug */,
+				CACD4A692E50B7610047E537 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CAD885DC2E51FD4800A26D9A /* XCRemoteSwiftPackageReference "ZipFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZipFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.9;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CAD885DD2E51FD4800A26D9A /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CAD885DC2E51FD4800A26D9A /* XCRemoteSwiftPackageReference "ZipFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CACD4A4B2E50B75F0047E537 /* Project object */;
+}
